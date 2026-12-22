@@ -13,6 +13,7 @@
         p, li { margin-bottom: 10px; }
         ul { padding-left: 22px; }
         .note { background: #f1f6fb; border-left: 4px solid #3498db; padding: 12px 16px; border-radius: 4px; margin: 16px 0; }
+        .app-box { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 14px 18px; margin: 14px 0; }
         .footer { margin-top: 44px; font-size: 0.9em; color: #7f8c8d; text-align: center; }
         a { color: #2980b9; }
         code { background: #f2f4f7; padding: 2px 6px; border-radius: 4px; font-size: 0.92em; }
@@ -20,64 +21,94 @@
 </head>
 <body>
     <div class="container">
-        <h1>LGS Sayacı – Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
-        <p><strong>Son Güncelleme:</strong> 18 Aralık 2026</p>
+        <h1>Okyay Yazılım – Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
+        <p><strong>Kapsanan Uygulamalar:</strong> LGS Sayacı ve KPSS Pusulam (KPSS Sayacı – <code>com.okyayyazilim.kpsssayac</code>)<br>
+        <strong>Son Güncelleme:</strong> 22 Aralık 2026</p>
 
-        <p>Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu (<strong>"KVKK"</strong>) ve ilgili gizlilik kuralları kapsamında, <strong>LGS Sayacı</strong> mobil uygulamasını kullanan kullanıcıları ve velilerini kişisel verilerin işlenmesi hakkında bilgilendirmek amacıyla hazırlanmıştır.</p>
+        <p>Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu (<strong>"KVKK"</strong>) ve ilgili gizlilik kuralları kapsamında, <strong>Okyay Yazılım</strong> tarafından sunulan <strong>LGS Sayacı</strong> ve <strong>KPSS Pusulam (KPSS Sayacı)</strong> mobil uygulamalarını kullanan kullanıcıları (ve gerektiğinde velilerini) kişisel verilerin işlenmesi hakkında bilgilendirmek amacıyla hazırlanmıştır.</p>
 
         <h2>1. Veri Sorumlusu ve İletişim</h2>
-        <p><strong>LGS Sayacı</strong>, <strong>Okyay Yazılım</strong> adı altında sunulan bağımsız bir eğitim uygulamasıdır. Veri sorumlusu <strong>İbrahim Can Okyay</strong>'dır. Kişisel verilerinizle ilgili her türlü talep ve KVKK başvurunuzu <a href="mailto:okyayyazilim.iletisim@gmail.com">okyayyazilim.iletisim@gmail.com</a> adresine iletebilirsiniz.</p>
+        <p><strong>LGS Sayacı</strong> ve <strong>KPSS Pusulam (KPSS Sayacı)</strong>, <strong>Okyay Yazılım</strong> adı altında sunulan bağımsız eğitim uygulamalarıdır. Veri sorumlusu <strong>İbrahim Can Okyay</strong>'dır. Kişisel verilerinizle ilgili her türlü talep ve KVKK başvurunuzu <a href="mailto:okyayyazilim.iletisim@gmail.com">okyayyazilim.iletisim@gmail.com</a> adresine iletebilirsiniz.</p>
 
         <div class="note">
-            <strong>Bağımsızlık Notu:</strong> LGS Sayacı; Millî Eğitim Bakanlığı (MEB) ile bağlantılı resmî bir uygulama değildir. Puan hesaplamaları ve lise taban puanları bilgilendirme ve çalışma desteği amaçlıdır.
+            <strong>Bağımsızlık ve Resmî Kurum Sorumluluk Reddi:</strong>
+            <ul>
+                <li><strong>LGS Sayacı;</strong> Millî Eğitim Bakanlığı (MEB) ile bağlantılı resmî bir uygulama değildir. Puan hesaplamaları ve lise taban puanları bilgilendirme ve çalışma desteği amaçlıdır.</li>
+                <li><strong>KPSS Pusulam (KPSS Sayacı);</strong> ÖSYM, T.C. Cumhurbaşkanlığı, bakanlıklar, üniversiteler veya herhangi bir resmî devlet kurumuyla bağlantılı değildir ve hiçbir kamu kurumunu temsil etmez. Puan hesaplamaları tahmini değerlerdir; hap özetler ve bilgi kartları yapay zeka destekli yardımcı çalışma materyalleridir. Kamu İlanları bölümü kamuya açık resmî kaynaklardan (<code>osym.gov.tr</code>, <code>resmigazete.gov.tr</code>, <code>ilan.gov.tr</code>, <code>kamuilan.sbb.gov.tr</code>, <code>kariyerkapisi.cbiko.gov.tr</code>, <code>iskur.gov.tr</code> vb.) derlenen bağlantıları listeler ve başvuru için doğrudan ilgili resmî sayfaya yönlendirir.</li>
+            </ul>
         </div>
 
         <h2>2. İşlenen Kişisel Veriler, Amaçlar ve Hukuki Sebepler</h2>
 
-        <h3>2.1. Cihazda Tutulan Çalışma Verileri</h3>
+        <h3>2.1. Cihazda Yerel Olarak Tutulan Çalışma Verileri</h3>
         <ul>
-            <li><strong>İşlenen veriler:</strong> Deneme netleri ve puan kayıtları, çalışma planı, konu ve görev ilerlemesi, hedef lise seçimi, yanlış soru fotoğrafları ve kullanıcı notları.</li>
-            <li><strong>İşleme amacı:</strong> Uygulamanın net/puan hesaplama, ilerleme takibi, çalışma planlama, hatırlatıcı bildirimler ve yanlış soru tekrarı özelliklerinin çalıştırılması.</li>
-            <li><strong>Toplama yöntemi:</strong> Doğrudan sizin tarafınızdan veya cihazınızdaki kamera uygulaması / Android fotoğraf seçicisi aracılığıyla kendi seçiminizle girilir.</li>
-            <li><strong>Saklama ortamı:</strong> Bu veriler <strong>yalnızca kendi cihazınızda yerel olarak</strong> saklanır; geliştirici sunucularına gönderilmez. Yeni uygulama sürümünde Android bulut yedekleme ve cihazlar arası otomatik aktarım kapatılmıştır. Kullanıcı kendi isteğiyle ilerleme veya deneme sonuç kartını başka uygulamalar üzerinden paylaşabilir.</li>
+            <li><strong>İşlenen veriler:</strong> Deneme netleri ve puan kayıtları, çalışma planı, konu ve görev ilerlemesi, Pomodoro/sınav saati istatistikleri, hedef lise veya KPSS hedef puan/sınav seçimi, KPSS Pusulam'da seçtiğiniz mezuniyet düzeyi/bölüm ve aday filtre tercihleri, yanlış soru fotoğrafları ve kullanıcı notları.</li>
+            <li><strong>İşleme amacı:</strong> Net/puan hesaplama, ilerleme ve seri takibi, çalışma planlama, yerel hatırlatıcı/ilan bildirimleri ve yanlış soru tekrarı özelliklerinin çalıştırılması.</li>
+            <li><strong>Toplama yöntemi:</strong> Doğrudan sizin tarafınızdan veya cihazınızdaki kamera uygulaması / Android fotoğraf seçicisi aracılığıyla kendi seçiminizle girilir. Uygulamalar hesap oluşturma veya oturum açma gerektirmez.</li>
+            <li><strong>Saklama ortamı:</strong> Bu veriler <strong>yalnızca kendi cihazınızda yerel olarak</strong> saklanır; geliştirici sunucularına gönderilmez.
+                <ul>
+                    <li><strong>LGS Sayacı:</strong> Güncel sürümde Android bulut yedekleme ve cihazlar arası otomatik aktarım kapatılmıştır.</li>
+                    <li><strong>KPSS Pusulam (KPSS Sayacı):</strong> Yerel kayıtlar geliştirici sunucularına aktarılmaz; cihazınızın kendi Android sistem yedekleme ayarlarına bağlı olarak kişisel Google yedeklemenize dahil edilebilir.</li>
+                </ul>
+                Kullanıcı kendi isteğiyle ilerleme veya deneme sonuç kartını başka uygulamalar üzerinden paylaşabilir.
+            </li>
             <li><strong>Hukuki sebep (KVKK m. 5/2):</strong> İlgili kişinin talep ettiği uygulama işlevlerinin sunulması için <strong>bir sözleşmenin kurulması veya ifasıyla doğrudan doğruya ilgili olması (m. 5/2-c)</strong> ve temel hak ve özgürlüklere zarar vermemek kaydıyla veri sorumlusunun <strong>meşru menfaati (m. 5/2-f)</strong>.</li>
         </ul>
 
-        <h3>2.2. Reklamlar ve Reklam Gizliliği Yönetimi (Google AdMob &amp; UMP)</h3>
-        <p>Uygulama ücretsiz olarak sunulur ve Google Mobile Ads SDK (AdMob) ile Google User Messaging Platform (UMP) üzerinden reklamlar gösterir:</p>
+        <h3>2.2. Kamu İlanları Akışı ve Resmî Bağlantılar (KPSS Pusulam)</h3>
         <ul>
-            <li>Banner reklamlar,</li>
-            <li>Soru çözümü ekranında tamamlanan soru grupları arasında geçiş reklamları,</li>
-            <li>Net hesaplama ekranında sonuç ve detaylı analiz karşılığı ödüllü reklamlar,</li>
-            <li>Ana ekranda isteğe bağlı geliştiriciye destek ödüllü reklamları.</li>
-        </ul>
-        <ul>
-            <li><strong>İşlenen veriler:</strong> IP adresi, IP adresinden çıkarılan yaklaşık konum, uygulama ve reklam etkileşimleri, teknik teşhis/çökme bilgileri ve reklam hizmeti/güvenlik amaçlı cihaz veya uygulama tanımlayıcıları.</li>
-            <li><strong>Çocuklara yönelik koruma önlemleri:</strong> Uygulama tüm kullanıcılara çocuklara yönelik reklam işleme ayarlarını uygular, maksimum içerik derecesini <strong>G</strong> ile sınırlar ve kişiselleştirilmiş reklam talep etmez. Sistem reklam kimliği (<code>AD_ID</code>) ve reklam ilgi alanlarına ilişkin Android izinleri güncel uygulama kodundan çıkarılmıştır.</li>
-            <li><strong>Hukuki sebep (KVKK m. 5):</strong> Uygulamanın ücretsiz sunulabilmesi, reklam gösterimi, ölçümü, güvenliği ve geçersiz trafiğin önlenmesi için veri sorumlusunun <strong>meşru menfaati (m. 5/2-f)</strong>; bölgesel düzenlemelerin rıza gerektirdiği durumlarda Google UMP ekranı üzerinden alınan <strong>açık rıza / tercih yönetimi (m. 5/1)</strong>. <em>(Uygulama içi bilgilendirme ekranı tek başına açık rıza anlamına gelmez.)</em></li>
+            <li><strong>Veri akışı:</strong> KPSS Pusulam, güncel kamu personel alımı duyurularını listelemek amacıyla salt okunur olarak kamuya açık <code>.gov.tr</code> / <code>.edu.tr</code> kaynaklarına ve tamamlayıcı ilan akışı JSON dosyasına (<code>raw.githubusercontent.com/okyayyazilim/kpss-ilan-verisi</code>) standart HTTPS istekleri gönderir.</li>
+            <li><strong>Kişisel veri gönderimi yok:</strong> Seçtiğiniz mezuniyet programı, aday profili (puan, yaş, YDS vb.) ve filtre tercihleri <strong>hiçbir sunucuya gönderilmez</strong>; tüm eşleştirme ve filtreleme işlemleri yalnızca kendi cihazınızda yerel olarak yapılır. Haricî bir resmî ilan bağlantısını açtığınızda cihazınızın tarayıcısı ilgili kurumun sitesine yönlenir ve o sitenin gizlilik kuralları geçerli olur.</li>
+            <li><strong>Uygulama içi güncelleme kontrolü:</strong> KPSS Pusulam, yeni sürümleri bildirmek için Google Play Uygulama İçi Güncelleme (In-App Updates) kütüphanesini kullanır.</li>
         </ul>
 
-        <h3>2.3. İletişim ve KVKK Başvuruları</h3>
+        <h3>2.3. Reklamlar ve Reklam Gizliliği (Google AdMob)</h3>
+        <p>Uygulamalar ücretsiz olarak sunulur ve <strong>Google Mobile Ads SDK (AdMob)</strong> üzerinden reklamlar gösterir. Reklam ve tanımlayıcı politikaları her uygulamanın hedef kitlesine göre ayrı ayrı uygulanır:</p>
+
+        <div class="app-box">
+            <strong>A) LGS Sayacı (Çocuklara ve Öğrencilere Yönelik Koruma — AdMob &amp; UMP)</strong>
+            <ul>
+                <li><strong>Gösterilen reklamlar:</strong> Banner reklamlar, soru çözümü ekranında tamamlanan soru grupları arasında geçiş reklamları, net hesaplama ekranında sonuç ve detaylı analiz karşılığı ödüllü reklamlar, ana ekranda isteğe bağlı geliştiriciye destek ödüllü reklamları.</li>
+                <li><strong>İşlenen veriler:</strong> IP adresi, IP adresinden çıkarılan yaklaşık konum, uygulama ve reklam etkileşimleri, teknik teşhis/çökme bilgileri ve reklam hizmeti/güvenlik amaçlı cihaz veya uygulama tanımlayıcıları.</li>
+                <li><strong>Çocuklara yönelik koruma önlemleri:</strong> LGS Sayacı tüm kullanıcılara çocuklara yönelik reklam işleme ayarlarını uygular, maksimum içerik derecesini <strong>G</strong> ile sınırlar ve kişiselleştirilmiş reklam talep etmez. Sistem reklam kimliği (<code>AD_ID</code>) ve reklam ilgi alanlarına ilişkin Android izinleri güncel LGS Sayacı kodundan çıkarılmıştır.</li>
+            </ul>
+        </div>
+
+        <div class="app-box">
+            <strong>B) KPSS Pusulam / KPSS Sayacı (18 Yaş ve Üzeri Hedef Kitle — AdMob &amp; AD_ID)</strong>
+            <ul>
+                <li><strong>Gösterilen reklamlar:</strong> Ana ekran, net hesaplama ve konu özetleri ekranlarında banner reklamlar; net hesaplama sonrasında ve mağaza/tema ekranında isteğe bağlı destek/ödül akışında geçiş reklamları.</li>
+                <li><strong>Google Mobile Ads SDK (AdMob) tarafından toplanan ve paylaşılan veriler:</strong> Yaklaşık konum (IP adresi tabanlı), uygulama ve reklam etkileşimleri, kilitlenme günlükleri, teknik teşhis bilgileri ve Android Reklam Kimliği (<code>com.google.android.gms.permission.AD_ID</code>) dahil cihaz veya diğer kimlikler.</li>
+                <li><strong>İşleme amaçları:</strong> Reklamcılık veya pazarlama, analiz, dolandırıcılığı/geçersiz trafiği önleme, güvenlik ve kanunlara uygunluk. Tüm reklam verileri aktarım sırasında HTTPS/TLS ile şifrelenir.</li>
+                <li><strong>Reklam kimliği tercihleri:</strong> Android cihazınızın <em>Ayarlar &gt; Google &gt; Reklamlar</em> menüsünden reklam kimliğinizi dilediğiniz zaman sıfırlayabilir veya silebilirsiniz.</li>
+            </ul>
+        </div>
+
         <ul>
-            <li><strong>İşlenen veriler:</strong> E-posta ile bize kendiniz ulaştığınızda e-posta adresiniz, mesaj içeriğiniz ve paylaşmayı tercih ettiğiniz bilgiler.</li>
+            <li><strong>Hukuki sebep (KVKK m. 5):</strong> Uygulamaların ücretsiz sunulabilmesi, reklam gösterimi, ölçümü, güvenliği ve geçersiz trafiğin önlenmesi için veri sorumlusunun <strong>meşru menfaati (m. 5/2-f)</strong>; bölgesel düzenlemelerin veya kişiselleştirilmiş reklamların rıza gerektirdiği durumlarda <strong>açık rıza / tercih yönetimi (m. 5/1)</strong>.</li>
+        </ul>
+
+        <h3>2.4. İletişim ve KVKK Başvuruları</h3>
+        <ul>
+            <li><strong>İşlenen veriler:</strong> E-posta ile bize kendiniz ulaştığınızda e-posta adresiniz, mesaj içeriğiniz ve paylaşmayı tercih ettiğiniz cihaz/sürüm bilgileri.</li>
             <li><strong>İşleme amacı:</strong> Destek, hata bildirimi ve KVKK m. 11 kapsamındaki taleplerinizin değerlendirilmesi ve yanıtlanması.</li>
-            <li><strong>Lütfen paylaşmayın:</strong> Destek mesajlarında okul adınızı, telefon numaranızı, T.C. kimlik numaranızı veya üçüncü kişilere ait kişisel verileri paylaşmayınız.</li>
+            <li><strong>Lütfen paylaşmayın:</strong> Destek mesajlarında okul/kurum adınızı, telefon numaranızı, T.C. kimlik numaranızı veya üçüncü kişilere ait kişisel verileri paylaşmayınız.</li>
             <li><strong>Hukuki sebep (KVKK m. 5/2):</strong> Veri sorumlusunun hukuki yükümlülüklerini (KVKK m. 13 başvuru yanıtlama yükümlülüğü) yerine getirmesi <strong>(m. 5/2-ç)</strong>, bir hakkın tesisi, kullanılması veya korunması için veri işlemenin zorunlu olması <strong>(m. 5/2-e)</strong> ve destek taleplerinin karşılanması için <strong>meşru menfaat (m. 5/2-f)</strong>.</li>
         </ul>
 
         <h2>3. Verilerin Alıcıları ve Yurt Dışına Aktarım</h2>
         <ul>
-            <li>Çalışma planı, deneme kayıtları ve yanlış soru fotoğraflarınız cihazınızdan dışarı aktarılmaz.</li>
-            <li>Reklam gösterimi ve gizlilik tercihi yönetimi amacıyla yukarıda sayılan reklam ve teknik veriler, <strong>Google Ireland Limited</strong> (AEA/İrlanda) ve altyapı hizmeti sağlayıcısı <strong>Google LLC</strong> (ABD ve diğer Google veri merkezi ülkeleri) sunucularına ağ üzerinden otomatik olarak aktarılabilir.</li>
+            <li>Çalışma planı, deneme kayıtları, aday profili filtreleri ve yanlış soru fotoğraflarınız geliştirici sunucularına aktarılmaz.</li>
+            <li>Reklam gösterimi, ölçüm ve güvenlik amacıyla yukarıda sayılan reklam ve teknik veriler, <strong>Google Ireland Limited</strong> (AEA/İrlanda) ve altyapı hizmeti sağlayıcısı <strong>Google LLC</strong> (ABD ve diğer Google veri merkezi ülkeleri) sunucularına ağ üzerinden otomatik olarak aktarılabilir.</li>
             <li>Google'ın veri işleme esasları hakkında detaylı bilgiye <a href="https://policies.google.com/privacy?hl=tr" target="_blank" rel="noopener noreferrer">Google Gizlilik Politikası</a> ve <a href="https://policies.google.com/technologies/partner-sites?hl=tr" target="_blank" rel="noopener noreferrer">Google İş Ortağı Uygulamaları Veri Kullanımı</a> sayfalarından ulaşabilirsiniz.</li>
-            <li>Aktarım, 6698 sayılı Kanun'un 9. maddesi kapsamında Google'ın ilgili veri işleme ve aktarım mekanizmaları ile geçerli olduğu durumlarda UMP tercihleriniz çerçevesinde gerçekleştirilir.</li>
+            <li>Aktarım, 6698 sayılı Kanun'un 9. maddesi kapsamında Google'ın ilgili veri işleme ve aktarım mekanizmaları ile geçerli olduğu durumlarda kullanıcı tercihleriniz çerçevesinde gerçekleştirilir.</li>
         </ul>
 
         <h2>4. Verilerin Saklama Süreleri ve Silinmesi</h2>
         <ul>
-            <li><strong>Cihazdaki çalışma verileri:</strong> Siz silene veya Android ayarlarından uygulama verilerini temizleyene kadar yalnızca cihazınızda saklanır. Deneme kayıtlarını ve yanlış soru fotoğraflarını ilgili uygulama ekranlarından tek tek silebilirsiniz.</li>
+            <li><strong>Cihazdaki çalışma verileri:</strong> Siz silene veya Android ayarlarından uygulama verilerini temizleyene ya da uygulamayı kaldırana kadar yalnızca cihazınızda saklanır. Deneme kayıtlarını ve yanlış soru fotoğraflarını ilgili uygulama ekranlarından tek tek silebilirsiniz.</li>
             <li><strong>E-posta destek ve KVKK başvuru kayıtları:</strong> Talebin sonuçlandırılmasından itibaren en fazla <strong>1 yıl</strong> (yasal yükümlülük veya olası uyuşmazlıklara ilişkin zamanaşımı süresi gerektiriyorsa ilgili kanuni süre boyunca) saklanır; ardından silinir veya anonimleştirilir.</li>
-            <li><strong>Eski Firebase geri bildirim verileri:</strong> Önceki uygulama sürümlerine ait Firebase mesajları, kota kayıtları ve anonim oturum hesapları 18 Aralık 2026 tarihinde sistemden kalıcı olarak silinmiş olup yeni sürümde uygulama içi sunuculu mesajlaşma bulunmamaktadır.</li>
+            <li><strong>Eski Firebase geri bildirim verileri (LGS Sayacı):</strong> Önceki LGS Sayacı sürümlerine ait Firebase mesajları, kota kayıtları ve anonim oturum hesapları 18 Aralık 2026 tarihinde sistemden kalıcı olarak silinmiş olup güncel sürümlerde uygulama içi sunuculu mesajlaşma bulunmamaktadır.</li>
             <li><strong>Reklam verileri:</strong> Google AdMob / UMP tarafından işlenen verilerin saklama süreleri Google'ın kendi veri saklama politikalarına tabidir.</li>
         </ul>
 
@@ -92,8 +123,8 @@
         </ul>
         <p>haklarına sahipsiniz. Başvurularınızı <a href="mailto:okyayyazilim.iletisim@gmail.com">okyayyazilim.iletisim@gmail.com</a> adresine iletebilirsiniz. Başvurular KVKK m. 13 uyarınca niteliğine göre en kısa sürede ve en geç <strong>30 gün</strong> içinde ücretsiz olarak sonuçlandırılır. 18 yaşından küçük kullanıcılar, gerekli olduğunda velilerinin desteğiyle bilgi alma ve başvuru haklarını kullanabilir.</p>
 
-        <h2>6. Öğrenciler İçin Kısa Özet</h2>
-        <p>Uygulamaya girdiğin çalışma planı, deneme netleri ve yanlış soru fotoğrafları <strong>yalnızca kendi telefonunda</strong> durur. Fotoğraf eklerken adın, okulun veya kimlik bilgilerinin görünmemesine dikkat et. Uygulama ücretsiz olduğu için içinde sana uygun reklamlar gösterilebilir; reklamlara tıklamak zorunda değilsin. Sorun yaşarsan veya soruların olursa bir yetişkinle birlikte <a href="mailto:okyayyazilim.iletisim@gmail.com">okyayyazilim.iletisim@gmail.com</a> adresine yazabilirsin.</p>
+        <h2>6. Kullanıcılar İçin Kısa Özet</h2>
+        <p>Uygulamalara girdiğin çalışma planı, deneme netleri, aday filtreleri ve yanlış soru fotoğrafları <strong>yalnızca kendi telefonunda</strong> durur. Fotoğraf eklerken adın, okulun veya kimlik bilgilerinin görünmemesine dikkat et. Uygulamalar ücretsiz olduğu için içinde reklamlar gösterilebilir; reklamlara tıklamak zorunda değilsin. Sorun yaşarsan veya soruların olursa <a href="mailto:okyayyazilim.iletisim@gmail.com">okyayyazilim.iletisim@gmail.com</a> adresine yazabilirsin (18 yaşından küçüksen bir yetişkinle birlikte).</p>
 
         <div class="footer">
             <p>&copy; 2026 Okyay Yazılım. Tüm hakları saklıdır.</p>
